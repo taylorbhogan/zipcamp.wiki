@@ -8,7 +8,7 @@
 </details>
 
 
-<details open>
+<details close>
 <summary><b>[[MVP Features List]]</b></summary>
 
 1. [Hosting on Heroku](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#1-hosting-on-heroku)
