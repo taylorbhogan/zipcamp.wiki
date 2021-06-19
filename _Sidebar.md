@@ -15,7 +15,7 @@
 2. [New Account Creation](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#2-new-account-creation-login-and-demo-login)
 3. [Posts](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#3-posts)
 4. [Comments](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#4-comments)
-5. [Retailer Reviews](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#5-retailer-reviews)
+5. [Adventures](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#5-adventures)
 6. [Search](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#6-search)
 </details>
 
