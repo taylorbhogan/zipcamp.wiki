@@ -20,12 +20,14 @@
 </details>
 
 
-<details>
+<details close>
 <summary><b>[[API Documentation]]</b></summary>
 </details>
 
+<details open>
 <summary><b>[[Database Schema]]</b></summary>
+</details>
 
-<details>
+<details open>
 <summary><b>[[Frontend Routes]]</b></summary>
 </details>
