@@ -24,9 +24,7 @@
 <summary><b>[[API Documentation]]</b></summary>
 </details>
 
-<details>
 <summary><b>[[Database Schema]]</b></summary>
-</details>
 
 <details>
 <summary><b>[[Frontend Routes]]</b></summary>
