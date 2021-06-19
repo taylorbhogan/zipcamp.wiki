@@ -21,5 +21,5 @@
 
 
 <details close>
-<summary><b>[[API]]</b></summary>
+<summary><b>[[API Documentation]]</b></summary>
 </details>
