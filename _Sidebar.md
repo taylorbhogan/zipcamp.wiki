@@ -18,3 +18,8 @@
 5. [Retailer Reviews](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#5-retailer-reviews)
 6. [Search](https://github.com/taylorbhogan/zipcamp/wiki/MVP-Features-List#6-search)
 </details>
+
+
+<details close>
+<summary><b>[[API]]</b></summary>
+</details>
